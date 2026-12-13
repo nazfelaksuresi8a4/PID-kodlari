@@ -45,5 +45,5 @@ while capture.isOpened():           #eger akis basladi ise sonsuza kadar tekrarl
             print('pan: {}  ||  tilt: {}'.format(pan,tilt))     #pan ve tilt açilari terminal ekranına yazdırılır.
 
 
-    cv.imshow('PD x-y CONTROL',frame)       #goruntu gercek zamanli gosterilir.
+    cv.imshow('P x-y CONTROL',frame)       #goruntu gercek zamanli gosterilir.
     cv.waitKey(25)  #.
